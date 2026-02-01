@@ -24,6 +24,11 @@ A powerful CLI tool to connect Tuya Smart Cameras to RTSP clients through revers
 ### Installation
 
 ```bash
+curl -fsSL https://raw.githubusercontent.com/noweheere/tuya-ipc-terminal/main/install.sh -o install.sh
+bash install.sh
+```
+
+```bash
 git clone <repository-url>
 cd tuya-ipc-terminal
 chmod +x build.sh
